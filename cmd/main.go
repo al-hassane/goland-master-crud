@@ -12,13 +12,14 @@ import (
 	"github.com/gorilla/mux"
 )
 
-const (
-	dbDriver = "mysql"
-	dbUser   = "root"
-	dbPass   = "harsh"
-	dbName   = "student"
-)
 
+
+var (
+	dbPass = os.Getenv("DB_PASS")
+	dbUser = os.Getenv("DB_USER")
+	dbName = os.Getenv("DB_NAME")
+	dbDriver = os.Getenv("DB_DRIVER")
+)
 type Users struct {
 	Id   int
 	Age  int
