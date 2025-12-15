@@ -150,7 +150,7 @@ func updateStudentHandler(w http.ResponseWriter, r *http.Request) {
 
 	fmt.Fprintln(w, "User updated successfully")
 }
-
+// explicit code
 func UpdateStudent(db *sql.DB, rollNo, age int, name string) error {
 	query := "UPDATE users SET name = ?, age = ? WHERE id = ?"
 	_, err := db.Exec(query, name, age, rollNo)
